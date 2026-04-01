@@ -1,0 +1,16 @@
+{
+    "name": "bpmn",
+    "version": "1.0.0",
+    "description": "",
+    "main": "unpack.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "xml2js": "^0.6.2"
+    }
+}
